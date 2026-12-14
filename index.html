@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ananda Estética e Saúde | Clínica Boutique em Palhoça/SC</title>
+  <meta
+    name="description"
+    content="Ananda Estética e Saúde em Palhoça/SC. Atendimento agendado e individualizado com protocolos faciais, corporais, pós-operatórios, pós-parto e terapêuticos."
+  />
+  <meta name="theme-color" content="#7D8478" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ananda Estética e Saúde | Palhoça/SC" />
+  <meta
+    property="og:description"
+    content="Cuidado personalizado para realçar sua beleza e promover saúde e bem-estar. Protocolos faciais, corporais, drenagem, pós-cirúrgico e pós-parto em Palhoça/SC."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Tipografia Editorial Boutique: Cormorant Garamond (títulos) + Plus Jakarta Sans (textos e valores) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Dados estruturados (SEO local) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HealthAndBeautyBusiness",
+      "name": "Ananda Estética e Saúde",
+      "description": "Clínica de estética facial, corporal, drenagem linfática, pós-operatório, pós-parto e terapias em Palhoça/SC com atendimento agendado e individualizado.",
+      "telephone": "+55-48-99623-0329",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Avenida das Tipuanas, 531 - Sala 2",
+        "addressLocality": "Palhoça",
+        "addressRegion": "SC",
+        "addressCountry": "BR"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "21:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/anandaesteticaesaude/",
+        "https://www.facebook.com/anandaesteticaesaude/"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#procedimentos">Ir para o catálogo de procedimentos</a>
+
+  <!-- =======================================================================
+       1. HEADER FIXO (NAVBAR)
+       ======================================================================= -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Ananda Estética e Saúde — Início">
+        <span class="brand-monogram" aria-hidden="true">
+          <svg viewBox="0 0 120 124" fill="none">
+            <path d="M60 15.2C58.6 13.6 55.6 12.2 55.6 9.8C55.6 8.3 56.8 7.2 58.2 7.2C59.1 7.2 59.7 7.7 60 8.3C60.3 7.7 60.9 7.2 61.8 7.2C63.2 7.2 64.4 8.3 64.4 9.8C64.4 12.2 61.4 13.6 60 15.2Z" fill="currentColor" />
+            <g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M60 21L21 112" />
+              <path d="M60 21L99 112" />
+              <path d="M35 24V112" />
+              <path d="M35 24C67 24 81 44 81 68C81 92 67 112 35 112" />
+              <path d="M85 24V112" />
+              <path d="M85 24L35 112" />
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ANANDA</span>
+          <span class="brand-sub">ESTÉTICA E SAÚDE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-active">Início</a></li>
+          <li><a href="#procedimentos" class="nav-link">Procedimentos</a></li>
+          <li><a href="#regras" class="nav-link">Regras de Agendamento</a></li>
+          <li><a href="#contato" class="nav-link">Localização e Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Ananda%20Est%C3%A9tica%20e%20Sa%C3%BAde."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-nav-cta"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+          </svg>
+          <span>Agendar via WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Abrir menu de navegação"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Mobile -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="Navegação móvel">
+        <ul class="mobile-nav-list">
+          <li><a href="#inicio" class="mobile-nav-link">Início</a></li>
+          <li><a href="#procedimentos" class="mobile-nav-link">Procedimentos</a></li>
+          <li><a href="#regras" class="mobile-nav-link">Regras de Agendamento</a></li>
+          <li><a href="#contato" class="mobile-nav-link">Localização e Contato</a></li>
+        </ul>
+        <a
+          href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Ananda%20Est%C3%A9tica%20e%20Sa%C3%BAde."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-full"
+        >
+          Agendar via WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =======================================================================
+         2. HERO SECTION EDITORIAL (2 COLUNAS ASSIMÉTRICAS)
+         ======================================================================= -->
+    <section class="hero" id="inicio">
+      <!-- Texturas suaves e marca d'água discreta -->
+      <div class="hero-ambient hero-ambient-rose" aria-hidden="true"></div>
+      <div class="hero-ambient hero-ambient-sage" aria-hidden="true"></div>
+      <div class="hero-watermark" aria-hidden="true">
+        <svg viewBox="0 0 120 124" fill="none">
+          <path d="M60 15.2C58.6 13.6 55.6 12.2 55.6 9.8C55.6 8.3 56.8 7.2 58.2 7.2C59.1 7.2 59.7 7.7 60 8.3C60.3 7.7 60.9 7.2 61.8 7.2C63.2 7.2 64.4 8.3 64.4 9.8C64.4 12.2 61.4 13.6 60 15.2Z" fill="currentColor" />
+          <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M60 21L21 112" />
+            <path d="M60 21L99 112" />
+            <path d="M35 24V112" />
+            <path d="M35 24C67 24 81 44 81 68C81 92 67 112 35 112" />
+            <path d="M85 24V112" />
+            <path d="M85 24L35 112" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Coluna Esquerda: Narrativa Editorial & CTAs -->
+        <div class="hero-content reveal">
+          <div class="hero-location-pill">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span>Bairro Madri, Palhoça/SC • Atendimento Agendado</span>
+          </div>
+
+          <h1 class="hero-title">
+            Cuidado personalizado para <em>realçar sua beleza</em> e promover saúde e bem-estar.
+          </h1>
+
+          <p class="hero-subtitle">
+            Atendimento agendado e individualizado em Palhoça/SC com protocolos faciais, corporais, pós-operatórios, pós-parto e terapêuticos pensados para o ritmo e a necessidade de cada pessoa.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20minha%20Consulta%20Inicial%20Est%C3%A9tica%20(R%24%2038%2C00)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              <span>Agendar Avaliação pelo WhatsApp</span>
+              <svg class="icon-sm btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+
+            <a href="#procedimentos" class="btn btn-soft btn-lg">
+              <span>Explorar Procedimentos</span>
+            </a>
+          </div>
+
+          <!-- Diferenciais com ícones Lucide em fundo Rosa Rosé 20% -->
+          <div class="hero-highlights">
+            <div class="hero-highlight-item">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+                </svg>
+              </span>
+              <div>
+                <strong>28 protocolos e planos</strong>
+                <span>Facial, corporal, saúde e pós-operatório</span>
+              </div>
+            </div>
+
+            <div class="hero-highlight-item">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </span>
+              <div>
+                <strong>Horário exclusivo</strong>
+                <span>Seg a Sex 08h–21h • Sáb a combinar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Composição Editorial de Fotos + Consulta Inicial Estética -->
+        <div class="hero-visual reveal">
+          <div class="hero-collage">
+            <div class="collage-backdrop" aria-hidden="true"></div>
+
+            <!-- Foto Principal (Limpeza de Pele) -->
+            <figure class="collage-frame collage-main">
+              <img
+                src="public/images/procedimentos/limpeza-de-pele.jpg"
+                alt="Atendimento facial relaxante na Ananda Estética e Saúde"
+                loading="eager"
+              />
+              <figcaption class="collage-caption">
+                <span class="collage-caption-dot" aria-hidden="true"></span>
+                <span>Protocolos Faciais &amp; Revitalização</span>
+              </figcaption>
+            </figure>
+
+            <!-- Foto Secundária sobreposta (Massagem Relaxante) -->
+            <figure class="collage-frame collage-secondary">
+              <img
+                src="public/images/procedimentos/massagem-relaxante-completa.jpg"
+                alt="Massagem relaxante e terapêutica na clínica"
+                loading="eager"
+              />
+            </figure>
+
+            <!-- Card Flutuante: Consulta Inicial Estética (R$ 38,00) -->
+            <aside class="hero-consultation-card" aria-labelledby="consulta-title">
+              <div class="consultation-head">
+                <div class="consultation-thumb">
+                  <img
+                    src="public/images/procedimentos/consulta-inicial.jpg"
+                    alt="Consulta Inicial Estética"
+                  />
+                </div>
+                <div class="consultation-meta">
+                  <span class="consultation-kicker">Primeiro passo recomendado</span>
+                  <h2 class="consultation-title" id="consulta-title">Consulta Inicial Estética</h2>
+                </div>
+                <span class="consultation-price" aria-label="Valor: trinta e oito reais">R$ 38,00</span>
+              </div>
+              <p class="consultation-desc">
+                Avalia a pele e o corpo, esclarece todas as dúvidas sobre os procedimentos e monta um orçamento personalizado para o seu objetivo.
+              </p>
+              <a
+                href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20a%20Consulta%20Inicial%20Est%C3%A9tica%20(R%24%2038%2C00)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="consultation-link"
+              >
+                <span>Agendar avaliação inicial</span>
+                <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. CATÁLOGO INTERATIVO DE PROCEDIMENTOS (COM FOTOS, ABAS, BUSCA E MODAL)
+         ======================================================================= -->
+    <section class="section catalog-section" id="procedimentos" aria-labelledby="catalog-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">Catálogo de Procedimentos</span>
+          <h2 class="section-title" id="catalog-heading">
+            Protocolos pensados para o <em>seu momento</em>
+          </h2>
+          <p class="section-desc">
+            Filtre por necessidade ou nome do procedimento, compare valores à vista e no cartão e abra os detalhes completos de cada protocolo.
+          </p>
+        </header>
+
+        <!-- Barra de Busca + Sugestões rápidas -->
+        <div class="catalog-controls reveal">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="procedureSearch"
+              class="search-input"
+              placeholder="Buscar por procedimento ou necessidade (ex.: acne, drenagem, gordura, pós-parto, dor)..."
+              aria-label="Filtrar procedimentos por nome ou necessidade"
+              autocomplete="off"
+            />
+            <button
+              type="button"
+              id="clearSearchBtn"
+              class="search-clear"
+              aria-label="Limpar busca"
+              hidden
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="quick-filters" id="quickFilters" aria-label="Sugestões rápidas de busca">
+            <!-- Renderizado via app.js -->
+          </div>
+        </div>
+
+        <!-- Abas de Categorias -->
+        <div class="tabs-shell reveal">
+          <div
+            class="category-tabs"
+            id="categoryTabs"
+            role="tablist"
+            aria-label="Categorias de procedimentos"
+          >
+            <!-- Renderizado via app.js -->
+          </div>
+        </div>
+
+        <!-- Barra de contexto da categoria ou resultado da busca -->
+        <div class="catalog-status" id="catalogStatus" aria-live="polite">
+          <!-- Renderizado via app.js -->
+        </div>
+
+        <!-- Grid uniforme de Cards com Foto no Topo -->
+        <div
+          class="procedures-grid"
+          id="proceduresGrid"
+          role="tabpanel"
+          aria-live="polite"
+        >
+          <!-- Renderizado via app.js -->
+        </div>
+
+        <!-- Estado vazio da busca -->
+        <div class="empty-state" id="emptyState" hidden>
+          <span class="icon-circle icon-circle-lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </span>
+          <h3>Nenhum procedimento encontrado</h3>
+          <p>
+            Não encontramos resultados exatos para "<span id="emptyQueryText"></span>". Você pode limpar a busca ou conversar conosco no WhatsApp — possuímos outras especialidades além deste catálogo.
+          </p>
+          <div class="empty-state-actions">
+            <button type="button" class="btn btn-primary" id="resetSearchBtn">
+              Mostrar todos os procedimentos
+            </button>
+            <a
+              href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20um%20procedimento%20na%20Ananda%20Est%C3%A9tica%20e%20Sa%C3%BAde."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-soft"
+            >
+              Consultar pelo WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Aviso Institucional abaixo dos cards -->
+        <aside class="catalog-notice reveal" aria-label="Aviso institucional">
+          <div class="catalog-notice-left">
+            <span class="notice-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+              </svg>
+            </span>
+            <div>
+              <span class="notice-kicker">Atendimento sob medida</span>
+              <p class="notice-text">
+                Possuímos outras especialidades na área de saúde, beleza, bem-estar e estética que não estão presentes neste catálogo. Entre em contato para saber mais.
+              </p>
+            </div>
+          </div>
+          <a
+            href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20outras%20especialidades%20da%20Ananda%20Est%C3%A9tica%20e%20Sa%C3%BAde."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-rose"
+          >
+            <span>Conversar no WhatsApp</span>
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. SEÇÃO "COMO FUNCIONA O AGENDAMENTO" (PAINEL ARQUITETÔNICO MODERNO)
+         ======================================================================= -->
+    <section class="section rules-section" id="regras" aria-labelledby="rules-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">Informações Importantes</span>
+          <h2 class="section-title" id="rules-heading">
+            Como funciona o <em>agendamento</em>
+          </h2>
+          <p class="section-desc">
+            Cada sessão é preparada exclusivamente para você. Conheça nossas diretrizes de horários, reserva de agenda e remarcação.
+          </p>
+        </header>
+
+        <div class="rules-panel reveal">
+          <!-- Painel Esquerdo: Horários & Sinal de 50% (Verde Sálvia Boutique) -->
+          <div class="rules-panel-sage">
+            <div class="rules-sage-watermark" aria-hidden="true">
+              <svg viewBox="0 0 120 124" fill="none">
+                <path d="M60 15.2C58.6 13.6 55.6 12.2 55.6 9.8C55.6 8.3 56.8 7.2 58.2 7.2C59.1 7.2 59.7 7.7 60 8.3C60.3 7.7 60.9 7.2 61.8 7.2C63.2 7.2 64.4 8.3 64.4 9.8C64.4 12.2 61.4 13.6 60 15.2Z" fill="currentColor" />
+                <g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M60 21L21 112" />
+                  <path d="M60 21L99 112" />
+                  <path d="M35 24V112" />
+                  <path d="M35 24C67 24 81 44 81 68C81 92 67 112 35 112" />
+                  <path d="M85 24V112" />
+                  <path d="M85 24L35 112" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="rules-sage-block">
+              <div class="rules-block-head">
+                <span class="icon-circle-dark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="rules-kicker-light">Agenda Individualizada</span>
+                  <h3 class="rules-heading-light">Horário de Atendimento</h3>
+                </div>
+              </div>
+
+              <div class="schedule-list">
+                <div class="schedule-item">
+                  <span>Segunda a Sexta</span>
+                  <strong>08h às 21h</strong>
+                </div>
+                <div class="schedule-item">
+                  <span>Sábado</span>
+                  <strong>A combinar</strong>
+                </div>
+              </div>
+              <p class="rules-sage-note">Atendimento exclusivamente agendado para garantir pontualidade e tranquilidade.</p>
+            </div>
+
+            <hr class="rules-divider" />
+
+            <div class="rules-sage-block">
+              <div class="rules-block-head">
+                <span class="icon-circle-dark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="14" x="2" y="5" rx="2" />
+                    <line x1="2" x2="22" y1="10" y2="10" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="rules-kicker-light">Confirmação de Horário</span>
+                  <h3 class="rules-heading-light">Reserva com Sinal de 50%</h3>
+                </div>
+              </div>
+
+              <p class="rules-sage-copy">
+                Para garantir seu horário exclusivo, é necessário o pagamento antecipado de <strong>50% do valor do procedimento</strong> em forma de sinal.
+              </p>
+
+              <div class="payment-pills" aria-label="Formas de pagamento aceitas">
+                <span>Pix</span>
+                <span>Dinheiro</span>
+                <span>Boleto</span>
+                <span>Débito</span>
+                <span>Crédito</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Painel Direito: Regras para não perder o sinal (Branco Editorial) -->
+          <div class="rules-panel-light">
+            <div class="rules-light-head">
+              <span class="rules-kicker-rose">Política de Transferência e Remarcação</span>
+              <h3 class="rules-heading-dark">Regras para não perder o sinal</h3>
+              <p class="rules-light-intro">
+                O valor pago antecipadamente <strong>não possui estorno</strong>, sendo permitida apenas a transferência para outro agendamento desde que nenhuma das regras abaixo seja quebrada:
+              </p>
+            </div>
+
+            <ol class="rules-steps">
+              <li class="rule-step">
+                <span class="icon-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 2h4" />
+                    <path d="m4.6 11 7.4 7.4" />
+                    <circle cx="12" cy="14" r="8" />
+                  </svg>
+                </span>
+                <div class="rule-step-body">
+                  <h4>Pontualidade rigorosa</h4>
+                  <p><strong>Não é tolerado atraso</strong>, preservando a qualidade do seu atendimento e o respeito aos demais horários agendados.</p>
+                </div>
+              </li>
+
+              <li class="rule-step">
+                <span class="icon-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+                    <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+                  </svg>
+                </span>
+                <div class="rule-step-body">
+                  <h4>Aviso prévio de 3 horas</h4>
+                  <p>Caso precise remarcar, avise com no mínimo <strong>3 horas de antecedência</strong> para manter o seu sinal válido.</p>
+                </div>
+              </li>
+
+              <li class="rule-step">
+                <span class="icon-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                    <line x1="16" x2="16" y1="2" y2="6" />
+                    <line x1="8" x2="8" y1="2" y2="6" />
+                    <line x1="3" x2="21" y1="10" y2="10" />
+                    <path d="m9 16 2 2 4-4" />
+                  </svg>
+                </span>
+                <div class="rule-step-body">
+                  <h4>Validade de 30 dias</h4>
+                  <p>Em caso de transferência, utilize o valor pago dentro de <strong>30 dias após a data do pagamento</strong>.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="rules-light-footer">
+              <a
+                href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Li%20as%20regras%20de%20agendamento%20e%20gostaria%20de%20reservar%20meu%20hor%C3%A1rio."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <span>Reservar meu horário pelo WhatsApp</span>
+                <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. LOCALIZAÇÃO E CONTATO
+         ======================================================================= -->
+    <section class="section contact-section" id="contato" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">Localização &amp; Contato</span>
+          <h2 class="section-title" id="contact-heading">
+            Nosso espaço no <em>Bairro Madri</em>, Palhoça
+          </h2>
+          <p class="section-desc">
+            Um ambiente acolhedor e tranquilo pensado para o seu bem-estar. Entre em contato para tirar dúvidas ou agendar seu atendimento.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <!-- Endereço -->
+            <div class="contact-card">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
+              <div class="contact-card-body">
+                <h3>Endereço do Consultório</h3>
+                <p>Avenida das Tipuanas, 531 - Sala 2<br />Bairro Madri - Palhoça/SC</p>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=Avenida+das+Tipuanas+531+Madri+Palhoca+SC"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                  </svg>
+                  <span>Como chegar</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="contact-card">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </span>
+              <div class="contact-card-body">
+                <h3>WhatsApp / Telefone</h3>
+                <p class="contact-phone">(48) 99623-0329</p>
+                <a
+                  href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20procedimentos."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-rose btn-sm"
+                >
+                  <span>Iniciar conversa no WhatsApp</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Redes Sociais -->
+            <div class="contact-card">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </span>
+              <div class="contact-card-body">
+                <h3>Redes Sociais</h3>
+                <p>Acompanhe cuidados diários, dicas e novidades:</p>
+                <div class="social-links">
+                  <a
+                    href="https://www.instagram.com/anandaesteticaesaude/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-pill"
+                  >
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                    </svg>
+                    <span>@anandaesteticaesaude</span>
+                  </a>
+                  <a
+                    href="https://www.facebook.com/anandaesteticaesaude/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-pill"
+                  >
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                    </svg>
+                    <span>Facebook</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mapa Incorporado Estilizado -->
+          <div class="map-frame reveal">
+            <div class="map-badge">
+              <span class="pill-dot" aria-hidden="true"></span>
+              <span>Ananda Estética e Saúde • Sala 2</span>
+            </div>
+            <iframe
+              title="Mapa — Ananda Estética e Saúde, Avenida das Tipuanas, 531, Bairro Madri, Palhoça/SC"
+              src="https://www.google.com/maps?q=Avenida+das+Tipuanas,+531+-+Madri,+Palho%C3%A7a+-+SC&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <div class="map-bar">
+              <span>Av. das Tipuanas, 531 - Sala 2, Bairro Madri - Palhoça/SC</span>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Avenida+das+Tipuanas+531+Madri+Palhoca+SC"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-bar-link"
+              >
+                Traçar rota →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       RODAPÉ
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg viewBox="0 0 120 124" fill="none" aria-hidden="true">
+            <path d="M60 15.2C58.6 13.6 55.6 12.2 55.6 9.8C55.6 8.3 56.8 7.2 58.2 7.2C59.1 7.2 59.7 7.7 60 8.3C60.3 7.7 60.9 7.2 61.8 7.2C63.2 7.2 64.4 8.3 64.4 9.8C64.4 12.2 61.4 13.6 60 15.2Z" fill="#D9B8B4" />
+            <g stroke="#D9B8B4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M60 21L21 112" />
+              <path d="M60 21L99 112" />
+              <path d="M35 24V112" />
+              <path d="M35 24C67 24 81 44 81 68C81 92 67 112 35 112" />
+              <path d="M85 24V112" />
+              <path d="M85 24L35 112" />
+            </g>
+          </svg>
+          <div>
+            <p class="footer-brand-name">ANANDA</p>
+            <p class="footer-brand-sub">ESTÉTICA E SAÚDE</p>
+          </div>
+        </div>
+        <p class="footer-tagline">
+          Cuidado personalizado com protocolos faciais, corporais, pós-operatórios e terapêuticos em Palhoça/SC.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#procedimentos">Procedimentos</a></li>
+          <li><a href="#regras">Regras de Agendamento</a></li>
+          <li><a href="#contato">Localização e Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <ul>
+          <li>Segunda a Sexta: 08h às 21h</li>
+          <li>Sábado: a combinar</li>
+          <li>Av. das Tipuanas, 531 - Sala 2</li>
+          <li>Bairro Madri - Palhoça/SC</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li>
+            <a href="https://wa.me/5548996230329" target="_blank" rel="noopener noreferrer">
+              WhatsApp: (48) 99623-0329
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/anandaesteticaesaude/" target="_blank" rel="noopener noreferrer">
+              Instagram: @anandaesteticaesaude
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/anandaesteticaesaude/" target="_blank" rel="noopener noreferrer">
+              Facebook: @anandaesteticaesaude
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="currentYear">2026</span> Ananda Estética e Saúde. Todos os direitos reservados.</p>
+        <p>Atendimento exclusivamente agendado • Palhoça/SC</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       MODAL / GAVETA "VER DETALHES DO PROTOCOLO"
+       ======================================================================= -->
+  <div
+    class="modal-overlay"
+    id="protocolModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-dialog" role="document">
+      <button
+        type="button"
+        class="modal-close"
+        id="modalCloseBtn"
+        aria-label="Fechar detalhes do protocolo"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-scroll" id="modalContent">
+        <!-- Preenchido dinamicamente pelo app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       BOTÃO FLUTUANTE DO WHATSAPP
+       ======================================================================= -->
+  <a
+    href="https://wa.me/5548996230329?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Ananda%20Est%C3%A9tica%20e%20Sa%C3%BAde."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Conversar pelo WhatsApp (48) 99623-0329"
+    title="Agendar pelo WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+    </svg>
+    <span class="whatsapp-float-label">WhatsApp</span>
+  </a>
+
+  <script src="src/data/procedimentos.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
